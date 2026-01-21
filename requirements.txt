@@ -1,0 +1,23 @@
+# Core
+python>=3.10
+
+# Deep Learning
+torch>=2.0
+torchvision>=0.15
+
+# Image & CV
+opencv-python
+Pillow
+scikit-image
+
+# Data & Visualization
+numpy
+pandas
+matplotlib
+seaborn
+
+# Training Utilities
+tqdm
+
+# Perceptual Loss
+lpips

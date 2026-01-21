@@ -1,0 +1,3 @@
+dataset: https://huggingface.co/datasets/nickpai/coco2017-colorization
+		https://www.kaggle.com/datasets/rohanraoeravelli/colour-greyscale-dataset?utm_source=chatgpt.com
+		https://www.kaggle.com/datasets/seungjunleeofficial/image-colorization

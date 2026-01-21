@@ -1,0 +1,5 @@
+research paper: https://www.emergentmind.com/papers/2212.11613
+				https://www.emergentmind.com/papers/2209.11223
+				https://www.catalyzex.com/paper/mmc-multi-modal-colorization-of-images-using
+				https://arxiv.org/abs/2210.11204
+				https://www.ivysci.com/en/articles/3172665__Image_colorization_A_survey_and_dataset
